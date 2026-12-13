@@ -1,0 +1,17 @@
+{"timestamp":"00:00:05.043","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:08.071","source":"Server","level":"LOG","message":"○ Compiling / ..."}
+{"timestamp":"00:00:12.222","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:00:12.614","source":"Server","level":"ERROR","message":"⨯ \"internal image response failed for\" \"/images/product-dragonfruit.jpg\" 404"}
+{"timestamp":"00:00:12.706","source":"Server","level":"ERROR","message":"⨯ \"internal image response failed for\" \"/images/product-citrus.jpg\" 404"}
+{"timestamp":"00:00:12.785","source":"Server","level":"ERROR","message":"⨯ \"internal image response failed for\" \"/images/about-orchard.jpg\" 404"}
+{"timestamp":"00:00:12.821","source":"Server","level":"ERROR","message":"⨯ \"internal image response failed for\" \"/images/product-avocado.jpg\" 404"}
+{"timestamp":"00:00:12.831","source":"Server","level":"ERROR","message":"⨯ \"internal image response failed for\" \"/images/hero.jpg\" 404"}
+{"timestamp":"00:00:12.841","source":"Server","level":"ERROR","message":"⨯ \"internal image response failed for\" \"/images/product-mango.jpg\" 404"}
+{"timestamp":"00:00:13.684","source":"Server","level":"ERROR","message":"⨯ \"internal image response failed for\" \"/images/service-wholesale.jpg\" 404"}
+{"timestamp":"00:00:13.692","source":"Server","level":"ERROR","message":"⨯ \"internal image response failed for\" \"/images/service-cafe.jpg\" 404"}
+{"timestamp":"00:00:13.700","source":"Server","level":"ERROR","message":"⨯ \"internal image response failed for\" \"/images/service-hampers.jpg\" 404"}
+{"timestamp":"00:00:18.958","source":"Server","level":"ERROR","message":"⨯ \"internal image response failed for\" \"/images/product-avocado.jpg\" 404"}
+{"timestamp":"00:00:18.964","source":"Server","level":"ERROR","message":"⨯ \"internal image response failed for\" \"/images/product-dragonfruit.jpg\" 404"}
+{"timestamp":"00:00:18.971","source":"Server","level":"ERROR","message":"⨯ \"internal image response failed for\" \"/images/product-mango.jpg\" 404"}
+{"timestamp":"00:00:19.791","source":"Server","level":"ERROR","message":"⨯ \"internal image response failed for\" \"/images/product-citrus.jpg\" 404"}
+{"timestamp":"00:00:25.075","source":"Server","level":"ERROR","message":"⨯ \"internal image response failed for\" \"/images/branch-cafe.jpg\" 404"}
