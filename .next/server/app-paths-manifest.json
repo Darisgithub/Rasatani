@@ -1,0 +1,10 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/api/admin/inquiries/[id]/route": "app/api/admin/inquiries/[id]/route.js",
+  "/api/admin/inquiries/route": "app/api/admin/inquiries/route.js",
+  "/api/health/route": "app/api/health/route.js",
+  "/api/inquiries/route": "app/api/inquiries/route.js",
+  "/page": "app/page.js"
+}
