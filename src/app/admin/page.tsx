@@ -1,7 +1,7 @@
 import { ArrowLeft, Inbox } from "lucide-react";
 import Link from "next/link";
 import AdminDashboard from "@/components/admin/AdminDashboard";
-import { supabase } from "@/lib/supabase";
+import { supabase, isSupabaseConfigured } from "@/lib/supabase";
 
 export const dynamic = "force-dynamic";
 
@@ -11,19 +11,21 @@ export const metadata = {
 };
 
 export default async function AdminPage() {
-  const { data, error } = await supabase
-    .from("inquiries")
-    .select("*")
-    .order("created_at", { ascending: false });
+  let inquiries: any[] = [];
 
-  if (error) {
-    console.error("Supabase fetch error:", error);
+  if (isSupabaseConfigured && supabase) {
+    const { data, error } = await supabase
+      .from("inquiries")
+      .select("*")
+      .order("created_at", { ascending: false });
+
+    if (!error && data) {
+      inquiries = data.map((row) => ({
+        ...row,
+        createdAt: row.created_at,
+      }));
+    }
   }
-
-  const inquiries = (data ?? []).map((row) => ({
-    ...row,
-    createdAt: row.created_at,
-  }));
 
   return (
     <main className="min-h-screen">

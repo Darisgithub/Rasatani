@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
-import { supabase } from "@/lib/supabase";
+import { supabase, isSupabaseConfigured } from "@/lib/supabase";
 
 const inquirySchema = z.object({
   name: z.string().trim().min(2, "Nama minimal 2 karakter.").max(100),
@@ -17,6 +17,13 @@ const inquirySchema = z.object({
 });
 
 export async function POST(req: Request) {
+  if (!isSupabaseConfigured || !supabase) {
+    return NextResponse.json(
+      { ok: false, error: "server", message: "Backend tidak dikonfigurasi. Hubungi admin." },
+      { status: 503 },
+    );
+  }
+
   try {
     const body = await req.json();
     const parsed = inquirySchema.safeParse(body);
